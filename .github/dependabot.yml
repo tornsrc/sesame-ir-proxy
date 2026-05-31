@@ -1,0 +1,13 @@
+version: 2
+updates:
+  # npm (package.json) の依存関係アップデート
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly" # 毎週チェック
+
+  # GitHub Actions (deploy.yml 等) のアクションアップデート
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly" # 毎週チェック
