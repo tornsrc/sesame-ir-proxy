@@ -1,0 +1,21 @@
+name = "sesame-ir-proxy"
+main = "src/worker.js"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+COGNITO_REGION = "ap-northeast-1"
+COGNITO_CLIENT_ID = "6ialca0p8u0lsgvbmvsljfm305"
+
+# 以下の機密情報は wrangler.toml には直接記載せず、
+# 本番環境では `npx wrangler secret put <NAME>` でシークレットとして登録し、
+# ローカル開発環境では `.dev.vars` に記載してください。
+#
+# ・WEBSOCKET_URL
+# ・HUB3_DEVICE_ID
+# ・IR_DEVICE_UUID
+# ・IR_COMMAND_ON
+# ・IR_COMMAND_OFF
+# ・COGNITO_REFRESH_TOKEN
+# ・COGNITO_DEVICE_KEY
+# ・AUTH_SECRET

@@ -1,0 +1,11 @@
+# Cloudflare Wrangler files
+.wrangler/
+.dev.vars
+
+# Dependency directories
+node_modules/
+
+# Local credentials & tokens (Sensitive)
+refresh_token.txt
+device_key.txt
+*.txt
