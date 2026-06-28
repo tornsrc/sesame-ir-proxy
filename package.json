@@ -10,6 +10,6 @@
     "wrangler": "^4.95.0"
   },
   "dependencies": {
-    "amazon-cognito-identity-js": "^6.3.16"
+    "amazon-cognito-identity-js": "^6.3.18"
   }
 }
